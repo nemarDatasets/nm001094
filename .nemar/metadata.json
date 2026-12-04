@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Neural and subjective effects of inhaled DMT in natural settings",
+  "description": "Raw 24-channel BioSemi EEG recordings (500 Hz) from 35 participants, collected before, during and after inhaled N,N-dimethyltryptamine (DMT) in natural settings. The dataset also includes eyes-closed and eyes-open resting-state recordings, and participants.tsv holds psychometric scales capturing subjective effects. It is a signal-identical BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a 24-channel BioSemi system at 500 Hz during inhaled DMT, eyes-closed resting state and eyes-open resting state in natural settings. Subjective effects were assessed with psychometric scales. The original data were converted to BIDS with MNE-BIDS without altering the signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Carla Pallavicini": {},
     "Federico Cavanna": {},
@@ -8,47 +13,24 @@
     "Laura Alethia de la Fuente": {},
     "Mauricio Arias": {},
     "Celeste Romero": {},
-    "Robin Carhart-Harris": {},
+    "Robin Carhart-Harris": {
+      "orcid": "0000-0002-6062-7150",
+      "affiliations": [
+        {
+          "name": "Centre for Psychedelic Research, Imperial College London, London, UK"
+        }
+      ]
+    },
     "Christopher Timmermann": {},
-    "Enzo Tagliazucchi": {}
-  },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.3992359",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001094",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001094",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+    "Enzo Tagliazucchi": {
+      "orcid": "0000-0003-0421-9993",
+      "affiliations": [
+        {
+          "name": "Departamento de F??sica, Universidad de Buenos Aires and Instituto de F??sica de Buenos Aires (IFIBA ??? CONICET), Buenos Aires, Argentina"
+        }
+      ]
     }
-  ],
-  "title": "Neural and subjective effects of inhaled DMT in natural settings",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "1.37 GB (105 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "description": "Raw 24-channel BioSemi EEG recordings (500 Hz) from 35 participants during inhaled N,N-dimethyltryptamine (DMT) administration in natural settings, alongside eyes-closed and eyes-open resting-state recordings. Psychometric scales are provided in participants.tsv. The dataset supports investigation of the neural and subjective effects of a short-acting psychedelic, and is a BIDS conversion of a Zenodo release.",
-  "methods_description": "24-channel BioSemi EEG recorded at 500 Hz in natural settings during inhaled DMT, eyes-closed rest, and eyes-open rest. Data were converted to BIDS using MNE-BIDS without altering signal values.",
+  },
   "keywords": [
     {
       "term": "EEG"
@@ -66,7 +48,47 @@
     },
     {
       "term": "altered states of consciousness"
+    },
+    {
+      "term": "natural settings"
     }
   ],
-  "source_hash": "4d5f00ef38b4839747fbaab5d6a8efeeb5a684f09adb061f767811e0618ba543"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.3992359",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001094",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001094",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1177/0269881120981384",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "1.37 GB (105 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "source_hash": "128773e899bdaf56c3414b466cb2296e0594dcb3c037e39d274fa3e44122eb3d"
 }
