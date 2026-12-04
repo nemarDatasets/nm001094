@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural and subjective effects of inhaled DMT in natural settings",
-  "description": "Raw 24-channel BioSemi EEG recordings (500 Hz) from 35 participants, collected before, during and after inhaled N,N-dimethyltryptamine (DMT) in natural settings. The dataset also includes eyes-closed and eyes-open resting-state recordings, and participants.tsv holds psychometric scales capturing subjective effects. It is a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a 24-channel BioSemi system at 500 Hz during inhaled DMT, eyes-closed resting state and eyes-open resting state in natural settings. Subjective effects were assessed with psychometric scales. The original data were converted to BIDS with MNE-BIDS without altering the signal values.",
+  "description": "Raw 24-channel BioSemi EEG recordings (500 Hz) from 35 participants, collected in natural settings during inhaled N,N-dimethyltryptamine (DMT) administration and during eyes-closed and eyes-open resting-state baselines. The dataset comprises 103 recordings (about 10.9 hours) and is paired with psychometric scales of subjective experience in participants.tsv. It is a signal-identical BIDS conversion of a Zenodo release and supports research on the neural correlates of the psychedelic state.",
+  "methods_description": "EEG was recorded with a 24-channel BioSemi system at 500 Hz in natural settings during inhaled DMT, eyes-closed rest and eyes-open rest. Subjective effects were assessed with psychometric scales. The source data were converted to BIDS with MNE-BIDS without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -88,7 +88,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "128773e899bdaf56c3414b466cb2296e0594dcb3c037e39d274fa3e44122eb3d"
+  "source_hash": "b3b80a24a123a47bc6ca2ba994b77c97382b27813af650cf76be7c6a3559462b"
 }
