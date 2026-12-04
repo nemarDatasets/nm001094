@@ -1,0 +1,35 @@
+{
+  "Name": "Neural and subjective effects of inhaled DMT in natural settings",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Carla Pallavicini",
+    "Federico Cavanna",
+    "Federico Zambelan",
+    "Laura Alethia de la Fuente",
+    "Mauricio Arias",
+    "Celeste Romero",
+    "Robin Carhart-Harris",
+    "Christopher Timmermann",
+    "Enzo Tagliazucchi"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.3992359",
+      "URL": "https://zenodo.org/records/3992359"
+    }
+  ],
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/3992359"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

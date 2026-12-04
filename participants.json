@@ -1,0 +1,296 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "species": {
+    "Description": "Species of the participant"
+  },
+  "SCID_Ev": {
+    "Description": "Psychometric scale score (SCID-Ev)"
+  },
+  "SCID_Dp": {
+    "Description": "Psychometric scale score (SCID-Dp)"
+  },
+  "SCID_OC": {
+    "Description": "Psychometric scale score (SCID-OC)"
+  },
+  "SCID_PA": {
+    "Description": "Psychometric scale score (SCID-PA)"
+  },
+  "SCID_Dpr": {
+    "Description": "Psychometric scale score (SCID-Dpr)"
+  },
+  "SCID_Par": {
+    "Description": "Psychometric scale score (SCID-Par)"
+  },
+  "SCID_Scht": {
+    "Description": "Psychometric scale score (SCID-Scht)"
+  },
+  "SCID_Sch": {
+    "Description": "Psychometric scale score (SCID-Sch)"
+  },
+  "SCID_Hist": {
+    "Description": "Psychometric scale score (SCID-Hist)"
+  },
+  "SCID_Nar": {
+    "Description": "Psychometric scale score (SCID-Nar)"
+  },
+  "SCID_BDL": {
+    "Description": "Psychometric scale score (SCID-BDL)"
+  },
+  "SCID_AS": {
+    "Description": "Psychometric scale score (SCID-AS)"
+  },
+  "BFI1_E": {
+    "Description": "Psychometric scale score (BFI1-E)"
+  },
+  "BFI1_A": {
+    "Description": "Psychometric scale score (BFI1-A)"
+  },
+  "BFI1_C": {
+    "Description": "Psychometric scale score (BFI1-C)"
+  },
+  "BFI1_N": {
+    "Description": "Psychometric scale score (BFI1-N)"
+  },
+  "BFI1_O": {
+    "Description": "Psychometric scale score (BFI1-O)"
+  },
+  "STAI1_E": {
+    "Description": "Psychometric scale score (STAI1-E)"
+  },
+  "STAI1_R": {
+    "Description": "Psychometric scale score (STAI1-R)"
+  },
+  "TAS1": {
+    "Description": "Psychometric scale score (TAS1)"
+  },
+  "MBS1_Dualismo": {
+    "Description": "Psychometric scale score (MBS1-Dualismo)"
+  },
+  "MBS1_Idealismo": {
+    "Description": "Psychometric scale score (MBS1-Idealismo)"
+  },
+  "MBS1_Materialismo": {
+    "Description": "Psychometric scale score (MBS1-Materialismo)"
+  },
+  "MBS1_OtrosReinos": {
+    "Description": "Psychometric scale score (MBS1-OtrosReinos)"
+  },
+  "MBS1_DeterminismoFatalista": {
+    "Description": "Psychometric scale score (MBS1-DeterminismoFatalista)"
+  },
+  "MBS1_LibreAlbedrio": {
+    "Description": "Psychometric scale score (MBS1-LibreAlbedrio)"
+  },
+  "PRE1_Set": {
+    "Description": "Psychometric scale score (PRE1-Set)"
+  },
+  "PRE1_Setting": {
+    "Description": "Psychometric scale score (PRE1-Setting)"
+  },
+  "PRE1_ClearIntentions": {
+    "Description": "Psychometric scale score (PRE1-ClearIntentions)"
+  },
+  "BFI2_E": {
+    "Description": "Psychometric scale score (BFI2-E)"
+  },
+  "BFI2_A": {
+    "Description": "Psychometric scale score (BFI2-A)"
+  },
+  "BFI2_C": {
+    "Description": "Psychometric scale score (BFI2-C)"
+  },
+  "BFI2_N": {
+    "Description": "Psychometric scale score (BFI2-N)"
+  },
+  "BFI2_O": {
+    "Description": "Psychometric scale score (BFI2-O)"
+  },
+  "STAI2_E": {
+    "Description": "Psychometric scale score (STAI2-E)"
+  },
+  "TAS2": {
+    "Description": "Psychometric scale score (TAS2)"
+  },
+  "MBS2_Dualismo": {
+    "Description": "Psychometric scale score (MBS2-Dualismo)"
+  },
+  "MBS2_Idealismo": {
+    "Description": "Psychometric scale score (MBS2-Idealismo)"
+  },
+  "MBS2_Materialismo": {
+    "Description": "Psychometric scale score (MBS2-Materialismo)"
+  },
+  "MBS2_OtrosReinos": {
+    "Description": "Psychometric scale score (MBS2-OtrosReinos)"
+  },
+  "MBS2_DeterminismoFatalista": {
+    "Description": "Psychometric scale score (MBS2-DeterminismoFatalista)"
+  },
+  "MBS2_LibreAlbedrio": {
+    "Description": "Psychometric scale score (MBS2-LibreAlbedrio)"
+  },
+  "5D_Unity": {
+    "Description": "Psychometric scale score (5D-Unity)"
+  },
+  "5D_Spiritual": {
+    "Description": "Psychometric scale score (5D-Spiritual)"
+  },
+  "5D_Blissful": {
+    "Description": "Psychometric scale score (5D-Blissful)"
+  },
+  "5D_Insightfulness": {
+    "Description": "Psychometric scale score (5D-Insightfulness)"
+  },
+  "5D_Disembodiment": {
+    "Description": "Psychometric scale score (5D-Disembodiment)"
+  },
+  "5D_ImpairedC_C": {
+    "Description": "Psychometric scale score (5D-ImpairedC&C)"
+  },
+  "5D_Anxiety": {
+    "Description": "Psychometric scale score (5D-Anxiety)"
+  },
+  "5D_ComplexImagery": {
+    "Description": "Psychometric scale score (5D-ComplexImagery)"
+  },
+  "5D_ElementaryImagery": {
+    "Description": "Psychometric scale score (5D-ElementaryImagery)"
+  },
+  "5D_AudioVisualSyn": {
+    "Description": "Psychometric scale score (5D-AudioVisualSyn)"
+  },
+  "5D_ChangedMeaning": {
+    "Description": "Psychometric scale score (5D-ChangedMeaning)"
+  },
+  "5D_OB1": {
+    "Description": "Psychometric scale score (5D-OB1)"
+  },
+  "5D_OB2": {
+    "Description": "Psychometric scale score (5D-OB2)"
+  },
+  "5D_OB3": {
+    "Description": "Psychometric scale score (5D-OB3)"
+  },
+  "5D_AED1": {
+    "Description": "Psychometric scale score (5D-AED1)"
+  },
+  "5D_AED2": {
+    "Description": "Psychometric scale score (5D-AED2)"
+  },
+  "5D_AED3": {
+    "Description": "Psychometric scale score (5D-AED3)"
+  },
+  "5D_VR1": {
+    "Description": "Psychometric scale score (5D-VR1)"
+  },
+  "5D_VR2": {
+    "Description": "Psychometric scale score (5D-VR2)"
+  },
+  "5D_VR3": {
+    "Description": "Psychometric scale score (5D-VR3)"
+  },
+  "5D_AA": {
+    "Description": "Psychometric scale score (5D-AA)"
+  },
+  "5D_RV": {
+    "Description": "Psychometric scale score (5D-RV)"
+  },
+  "5D_Total": {
+    "Description": "Psychometric scale score (5D-Total)"
+  },
+  "NDE_Cogn": {
+    "Description": "Psychometric scale score (NDE-Cogn)"
+  },
+  "NDE_Afect": {
+    "Description": "Psychometric scale score (NDE-Afect)"
+  },
+  "NDE_Paran": {
+    "Description": "Psychometric scale score (NDE-Paran)"
+  },
+  "NDE_Trasc": {
+    "Description": "Psychometric scale score (NDE-Trasc)"
+  },
+  "NDE_Total": {
+    "Description": "Psychometric scale score (NDE-Total)"
+  },
+  "Post_Mystical": {
+    "Description": "Psychometric scale score (Post-Mystical)"
+  },
+  "Post_PositiveMood": {
+    "Description": "Psychometric scale score (Post-PositiveMood)"
+  },
+  "Post_Trandesendence_of_Time_and_Space": {
+    "Description": "Psychometric scale score (Post-Trandesendence of Time and Space)"
+  },
+  "Post_Innefability": {
+    "Description": "Psychometric scale score (Post-Innefability)"
+  },
+  "Post_Total": {
+    "Description": "Psychometric scale score (Post-Total)"
+  },
+  "Post_Mystical_InternalUnity": {
+    "Description": "Psychometric scale score (Post-Mystical_InternalUnity)"
+  },
+  "Post_Mystical_ExternalUnity": {
+    "Description": "Psychometric scale score (Post-Mystical_ExternalUnity)"
+  },
+  "Post_Mystical_NoeticQuality": {
+    "Description": "Psychometric scale score (Post-Mystical_NoeticQuality)"
+  },
+  "Post_Mystical_Sacredness": {
+    "Description": "Psychometric scale score (Post-Mystical_Sacredness)"
+  },
+  "Post_Setting": {
+    "Description": "Psychometric scale score (Post-Setting)"
+  },
+  "Post_SocialFactors": {
+    "Description": "Psychometric scale score (Post-SocialFactors)"
+  },
+  "Post_Fusion": {
+    "Description": "Psychometric scale score (Post-Fusion)"
+  },
+  "Post_Awe": {
+    "Description": "Psychometric scale score (Post-Awe)"
+  },
+  "d_BFI_E": {
+    "Description": "Psychometric scale score (d_BFI-E)"
+  },
+  "d_BFI_A": {
+    "Description": "Psychometric scale score (d_BFI-A)"
+  },
+  "d_BFI_C": {
+    "Description": "Psychometric scale score (d_BFI-C)"
+  },
+  "d_BFI_N": {
+    "Description": "Psychometric scale score (d_BFI-N)"
+  },
+  "d_BFI_O": {
+    "Description": "Psychometric scale score (d_BFI-O)"
+  },
+  "d_STAI_E": {
+    "Description": "Psychometric scale score (d_STAI-E)"
+  },
+  "d_TAS": {
+    "Description": "Psychometric scale score (d_TAS)"
+  },
+  "d_MBS_Dualismo": {
+    "Description": "Psychometric scale score (d_MBS-Dualismo)"
+  },
+  "d_MBS_Idealismo": {
+    "Description": "Psychometric scale score (d_MBS-Idealismo)"
+  },
+  "d_MBS_Materialismo": {
+    "Description": "Psychometric scale score (d_MBS-Materialismo)"
+  },
+  "d_MBS_OtrosReinos": {
+    "Description": "Psychometric scale score (d_MBS-OtrosReinos)"
+  },
+  "d_MBS_DeterminismoFatalista": {
+    "Description": "Psychometric scale score (d_MBS-DeterminismoFatalista)"
+  },
+  "d_MBS_LibreAlbedrio": {
+    "Description": "Psychometric scale score (d_MBS-LibreAlbedrio)"
+  }
+}
