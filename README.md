@@ -16,7 +16,7 @@ Converted to BIDS EEG (`DatasetType`: `raw`) using MNE-BIDS without altering the
 ## Licence and ethics status (2026-12-04)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+- Ethics approvals recorded in dataset_description.json: Committee for Research Ethics at the 'Jose Maria Ramos Mejia' General Hospital (Buenos Aires, Argentina; Declaration of Helsinki; DOI 10.1177/0269881120981384).
 
 ## At a glance
 

@@ -29,7 +29,11 @@
   ],
   "Version": "1.0.0",
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/3992359"
+    "https://zenodo.org/records/3992359",
+    "https://doi.org/10.1177/0269881120981384"
+  ],
+  "EthicsApprovals": [
+    "Committee for Research Ethics at the 'Jose Maria Ramos Mejia' General Hospital (Buenos Aires, Argentina; Declaration of Helsinki)"
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
