@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural and subjective effects of inhaled DMT in natural settings",
-  "description": "Raw 24-channel BioSemi EEG recordings (500 Hz) from 35 participants, collected in natural settings during inhaled N,N-dimethyltryptamine (DMT) administration and during eyes-closed and eyes-open resting-state baselines. The dataset comprises 103 recordings (about 10.9 hours) and is paired with psychometric scales of subjective experience in participants.tsv. It is a signal-identical BIDS conversion of a Zenodo release and supports research on the neural correlates of the psychedelic state.",
-  "methods_description": "EEG was recorded with a 24-channel BioSemi system at 500 Hz in natural settings during inhaled DMT, eyes-closed rest and eyes-open rest. Subjective effects were assessed with psychometric scales. The source data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "Raw 24-channel BioSemi EEG recordings (500 Hz) from 35 participants, collected during inhaled N,N-dimethyltryptamine (DMT) experiences in natural settings. The dataset also includes eyes-closed and eyes-open resting-state recordings, with psychometric scales provided in participants.tsv. It is a BIDS conversion of a previously released Zenodo dataset and supports study of the neural and subjective effects of a short-acting psychedelic.",
+  "methods_description": "24-channel BioSemi EEG was recorded at 500 Hz in 35 participants across three tasks: inhaled DMT, eyes-closed rest, and eyes-open rest, in natural settings. The source data were converted to BIDS with MNE-BIDS without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
