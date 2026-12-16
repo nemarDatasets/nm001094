@@ -2,27 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural and subjective effects of inhaled DMT in natural settings",
-  "description": "Raw 24-channel BioSemi EEG recordings (500 Hz) from 35 participants, collected during inhaled N,N-dimethyltryptamine (DMT) experiences in natural settings. The dataset also includes eyes-closed and eyes-open resting-state recordings, with psychometric scales provided in participants.tsv. It is a BIDS conversion of a previously released Zenodo dataset and supports study of the neural and subjective effects of a short-acting psychedelic.",
-  "methods_description": "24-channel BioSemi EEG was recorded at 500 Hz in 35 participants across three tasks: inhaled DMT, eyes-closed rest, and eyes-open rest, in natural settings. The source data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "This dataset contains raw 24-channel BioSemi EEG recordings (500 Hz) from 35 participants, acquired during inhaled N,N-dimethyltryptamine (DMT) and during eyes-closed and eyes-open resting states in natural settings. The recordings total about 10.89 hours and are paired with psychometric scales in participants.tsv. It is a signal-identical BIDS conversion of a Zenodo release, intended for studying the neural and subjective effects of DMT.",
+  "methods_description": "EEG was recorded with a 24-channel BioSemi system at 500 Hz in natural settings during inhaled DMT, eyes-closed rest, and eyes-open rest. Subjective effects were assessed with psychometric scales. The data were converted to BIDS with MNE-BIDS without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "1.4 GB (105 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "b3b80a24a123a47bc6ca2ba994b77c97382b27813af650cf76be7c6a3559462b",
   "authors": {
     "Carla Pallavicini": {},
     "Federico Cavanna": {},
@@ -53,6 +36,9 @@
       "term": "EEG"
     },
     {
+      "term": "DMT"
+    },
+    {
       "term": "N,N-Dimethyltryptamine",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004130"
@@ -64,10 +50,9 @@
       "term": "resting state"
     },
     {
-      "term": "altered states of consciousness"
-    },
-    {
-      "term": "natural settings"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -91,5 +76,22 @@
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "1.37 GB (105 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "4c47275cd67821ff1dbe0cd27044622bb43dd8f8fb9c4542697a366c13ef0c66"
 }
